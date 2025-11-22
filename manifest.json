@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Tabelog List Extractor",
+  "version": "1.0",
+  "description": "食べログの一覧ページから店舗情報を抽出してシンプルに表示",
+  "permissions": ["activeTab", "scripting"],
+  "content_scripts": [
+    {
+      "matches": ["*://tabelog.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
+

@@ -1,0 +1,20 @@
+body {
+  width: 280px;
+  padding: 10px;
+  font-family: sans-serif;
+}
+
+#list {
+  margin-top: 10px;
+}
+
+.shop {
+  border-bottom: 1px solid #ddd;
+  padding: 8px 0;
+}
+.shop a {
+  font-weight: bold;
+  color: #007aff;
+  text-decoration: none;
+}
+
